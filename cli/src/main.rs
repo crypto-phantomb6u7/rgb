@@ -1,4 +1,4 @@
-// Standard Library for RGB smart contracts
+// Wallet Library for RGB smart contracts
 //
 // SPDX-License-Identifier: Apache-2.0
 //
@@ -25,7 +25,8 @@
 #[macro_use]
 extern crate clap;
 
-mod cmd;
+pub mod opts;
+pub mod cmd;
 
 use clap::Parser;
 
