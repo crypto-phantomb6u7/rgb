@@ -34,3 +34,6 @@ extern crate serde;
 
 pub mod descriptor;
 pub mod wallet;
+mod coinselect;
+
+pub use coinselect::CoinselectStrategy;
