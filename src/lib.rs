@@ -31,14 +31,17 @@ extern crate amplify;
 #[cfg(feature = "serde")]
 #[macro_use]
 extern crate serde;
+extern crate core;
 
 pub mod descriptor;
 mod owner;
 mod coinselect;
 mod runtime;
+mod payment;
 
 pub use coinselect::CoinselectStrategy;
 pub use owner::Owner;
+pub use payment::Payment;
 #[cfg(feature = "fs")]
 pub use runtime::file::{ConsignmentStream, RgbpRuntimeDir, Transfer};
 pub use runtime::{PayError, RgbRuntime, SyncError, TransferError};
